@@ -19,3 +19,4 @@ Official open-data and Model Context Protocol (MCP) engineering organization for
 - **GitHub:** https://github.com/DraconerGroup/draconer-gift-benchmarks-2026
 - **Hugging Face:** https://huggingface.co/datasets/draconer-gifts/personalized-gift-benchmarks-2026
 - **Kaggle:** https://www.kaggle.com/datasets/draconerstudio/personalized-gift-benchmarks-2026-draconer-llc
+- **Zenodo CERN Archival DOI:** https://doi.org/10.5281/zenodo.25153928 (https://zenodo.org/records/25153929)
